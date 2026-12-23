@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+
+## [1.0.0] - 2026-12-22
+
+### Added
+- **Eco Dark Theme**: the Deep Dark UI colors from the JetBrains Theme with the syntax palette recovered from the compiled `eco-color_theme.json` (Eco Theme 0.0.14).
+- TextMate scope coverage expanded to the full language set of the JetBrains Theme: JavaScript, TypeScript, React, Angular, HTML, CSS, Astro, Java, Groovy, Python, Go, Rust, Bash, Dart, Flutter, JSON, YAML, TOML, XML, Terraform (HCL), Jenkinsfile and Markdown.
+- 39 Rust semantic token colors so rust-analyzer highlights Rust consistently without extra settings.
+- Extension icon, README, CHANGELOG and repository layout (`themes/base/`, `themes/partials/`, `scripts/build-themes.js`).
+- GitHub Actions CI workflow that builds and packages the extension on every push and pull request.
+- GitHub Actions release workflow that publishes the extension to Open VSX and the Visual Studio Marketplace from a `v*` tag.
+
+### Changed
+- All syntax colors come from the original Eco palette: comments `#c4c5a27a`, text `#ABB2BF`, numbers and constants `#b092a5`, keywords `#7ca1b9`, strings `#c4c5a2`, functions and tags `#cc6666`, operators, storage and property names `#7fa1bd`, types `#8abeb7`, variables `#eaeaead0`, Rust module types `#D4BE98`, and Rust/Go control flow `#bd7f7f`.
+- Added Echo-colored rules where the original theme had none: constants, Rust attributes and metavariables, Angular/Astro/TSX tags, CSS selectors, regexp strings and Markdown.

@@ -1,0 +1,10 @@
+node_modules/
+.github/
+*.vsix
+.vscode/
+.vscode-test/
+.gitignore
+scripts/
+themes/base/
+themes/partials/
+AGENTS.md

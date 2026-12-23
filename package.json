@@ -1,0 +1,52 @@
+{
+	"name": "eco-theme",
+	"displayName": "Eco Theme",
+	"description": "Deep dark theme for VS Code with the Eco syntax palette.",
+	"publisher": "kenethriera",
+	"version": "1.0.0",
+	"icon": "images/eco.png",
+	"engines": {
+		"vscode": "^1.60.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"vscode",
+		"theme",
+		"eco",
+		"echo",
+		"dark theme",
+		"deep dark",
+		"programming",
+		"editor",
+		"color scheme",
+		"syntax highlighting",
+		"developer theme",
+		"ide"
+	],
+	"scripts": {
+		"build": "node scripts/build-themes.js",
+		"vscode:prepublish": "npm run build",
+		"package": "npx --yes @vscode/vsce@4 package",
+		"publish": "npx --yes @vscode/vsce@4 publish"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/rierarizzo/eco-theme"
+	},
+	"homepage": "https://github.com/rierarizzo/eco-theme#readme",
+	"bugs": {
+		"url": "https://github.com/rierarizzo/eco-theme/issues"
+	},
+	"license": "CC0-1.0",
+	"contributes": {
+		"themes": [
+			{
+				"label": "Eco Dark Theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/generated/eco-dark-color_theme.json"
+			}
+		]
+	}
+}

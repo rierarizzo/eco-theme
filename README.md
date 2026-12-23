@@ -1,0 +1,78 @@
+<p align="center">
+  <img src="images/eco.png" alt="Eco Dark Theme logo" width="160" />
+</p>
+
+<h1 align="center">Eco Theme</h1>
+
+<p align="center">
+  A deep dark theme for VS Code with the Eco syntax palette.
+</p>
+
+## Theme
+
+- **Eco Dark Theme**: a deep dark UI paired with the Eco syntax palette: muted sage strings, coral functions, steel-blue operators and teal types on a `#121314` editor background.
+
+## Installation
+
+1. Open VS Code extensions (`Ctrl+Shift+X`).
+2. Search for **Eco Theme**.
+3. Install and select **Eco Dark Theme**.
+
+## Supported Languages
+
+Optimized highlighting for:
+
+- JavaScript, TypeScript, React, Angular, HTML, CSS, Astro
+- Java, Groovy, Python, Go, Rust, Bash
+- Dart, Flutter
+- JSON, YAML, TOML, XML, Terraform (HCL), Jenkinsfile
+- Markdown
+
+The theme also ships Rust semantic token colors, so rust-analyzer highlights Rust consistently with no extra settings.
+
+## Colors
+
+| Scope | Color | Hex |
+| ------- | ------- | ----- |
+| Text | Light Gray | `#ABB2BF` |
+| Comments | Muted Sage | `#c4c5a27a` |
+| Numbers / Constants | Mauve | `#b092a5` |
+| Keywords | Slate Blue | `#7ca1b9` |
+| Strings | Sage | `#c4c5a2` |
+| Functions / Tags | Coral | `#cc6666` |
+| Operators / Storage / Property Names | Steel Blue | `#7fa1bd` |
+| Types | Teal | `#8abeb7` |
+| Variables | Bright Gray | `#eaeaead0` |
+| Rust Module Types | Sand | `#D4BE98` |
+| Rust / Go Control Flow | Rose | `#bd7f7f` |
+
+## Development
+
+No dependencies are needed (Node 22+ for packaging):
+
+```bash
+npm run build    # regenerate themes/generated/ from themes/base and themes/partials
+npm run package  # build and produce eco-theme-<version>.vsix
+```
+
+### Releasing
+
+```bash
+# 1. Add the new version's entry to CHANGELOG.md, then commit it
+git commit -am "docs: changelog for 1.0.0"
+
+# 2. Bump package.json and create the tag (patch, minor or major)
+npm version patch -m "chore: release v%s"
+
+# 3. Push the commit and the tag: CI publishes to both marketplaces
+git push
+git push --tags
+```
+
+The tag must equal the `package.json` version (for example `v1.0.0`), or CI refuses to publish. A version already on the Marketplace cannot be replaced, so never reuse one. Do not run `npm run publish` locally: pushing the tag already publishes.
+
+The release workflow publishes to Open VSX and the Visual Studio Marketplace. Add the `VSCE_PAT` and `OVSX_PAT` repository secrets before pushing the first tag; without `OVSX_PAT` the Open VSX step is skipped.
+
+## License
+
+[CC0-1.0](LICENSE.md)
