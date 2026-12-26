@@ -50,7 +50,19 @@
             "punctuation.definition.interpolation.rust",
             "meta.interpolation.rust",
             "keyword.operator.exponent.rust",
-            "keyword.operator.exponent.sign.rust"
+            "keyword.operator.exponent.sign.rust",
+            "constant.other.placeholder.go",
+            "constant.other.rune.go",
+            "keyword.other.unit.binary.go",
+            "keyword.other.unit.octal.go",
+            "keyword.other.unit.hexadecimal.go",
+            "keyword.other.unit.exponent.decimal.go",
+            "keyword.other.unit.exponent.hexadecimal.go",
+            "keyword.other.unit.imaginary.go",
+            "keyword.operator.plus.exponent.decimal.go",
+            "keyword.operator.plus.exponent.hexadecimal.go",
+            "keyword.operator.minus.exponent.decimal.go",
+            "keyword.operator.minus.exponent.hexadecimal.go"
         ],
         "settings": {
             "foreground": "#b092a5"
@@ -148,7 +160,8 @@
     },
     {
         "scope": [
-            "entity.name.type.mod.rust"
+            "entity.name.type.mod.rust",
+            "constant.character.escape.go"
         ],
         "settings": {
             "foreground": "#D4BE98"
