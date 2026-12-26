@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [1.1.0] - 2026-12-26
+
+### Added
+- Go highlighting for format verbs (`%s`, `%w`, ...), escape sequences (`\n`, `\t`, ...), rune literals, and numeric prefixes, exponents and imaginary suffixes.
+
 ## [1.0.1] - 2026-12-24
 
 ### Fixed
