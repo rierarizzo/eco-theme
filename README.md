@@ -47,6 +47,10 @@ The theme also ships Rust semantic token colors, so rust-analyzer highlights Rus
 | Rust / Go Control Flow | Rose | `#bd7f7f` |
 | Terminal | Eco ANSI palette | black `#2a2b2c`, red `#cc6666`, green `#c4c5a2`, yellow `#d4be98`, blue `#7ca1b9`, magenta `#b092a5`, cyan `#8abeb7`, white `#abb2bf` |
 
+## Windows Terminal
+
+A matching Windows Terminal scheme is available in [`extras/windows-terminal/eco-dark.json`](extras/windows-terminal/eco-dark.json). Add it to the `schemes` array in your Windows Terminal `settings.json`, then select **Eco Dark** as the profile color scheme.
+
 ## Development
 
 No dependencies are needed (Node 22+ for packaging):

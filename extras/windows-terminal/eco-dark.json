@@ -1,0 +1,23 @@
+{
+    "background": "#191a1b",
+    "black": "#2a2b2c",
+    "blue": "#7ca1b9",
+    "brightBlack": "#8c8c8c",
+    "brightBlue": "#7fa1bd",
+    "brightCyan": "#8abeb7",
+    "brightGreen": "#73c991",
+    "brightPurple": "#bd7f7f",
+    "brightRed": "#f48771",
+    "brightWhite": "#eaeaea",
+    "brightYellow": "#e5ba7d",
+    "cursorColor": "#bfbfbf",
+    "cyan": "#8abeb7",
+    "foreground": "#bfbfbf",
+    "green": "#c4c5a2",
+    "name": "Eco Dark",
+    "purple": "#b092a5",
+    "red": "#cc6666",
+    "selectionBackground": "#1f323b",
+    "white": "#abb2bf",
+    "yellow": "#d4be98"
+}

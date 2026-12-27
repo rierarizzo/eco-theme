@@ -7,4 +7,5 @@ node_modules/
 scripts/
 themes/base/
 themes/partials/
+extras/
 AGENTS.md
