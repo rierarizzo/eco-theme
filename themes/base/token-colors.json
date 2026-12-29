@@ -155,7 +155,10 @@
             "meta.jsx.children.tsx",
             "meta.object-literal.key.js",
             "meta.object-literal.key.tsx",
-            "constant.other.key.java"
+            "constant.other.key.java",
+            "storage.modifier.package.java",
+            "storage.modifier.import.java",
+            "meta.import.java variable.language.wildcard.java"
         ],
         "settings": {
             "foreground": "#eaeaead0"
@@ -164,10 +167,7 @@
     {
         "scope": [
             "entity.name.type.mod.rust",
-            "constant.character.escape.go",
-            "storage.modifier.package.java",
-            "storage.modifier.import.java",
-            "meta.import.java variable.language.wildcard.java"
+            "constant.character.escape.go"
         ],
         "settings": {
             "foreground": "#D4BE98"

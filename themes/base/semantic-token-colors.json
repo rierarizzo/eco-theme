@@ -38,7 +38,7 @@
     "formatSpecifier:rust": "#b092a5",
     "operator.controlFlow:rust": "#7ca1b9",
     "comment.documentation:rust": "#c4c5a27a",
-    "namespace:java": "#D4BE98",
-    "*.importDeclaration:java": "#D4BE98",
+    "namespace:java": "#eaeaead0",
+    "*.importDeclaration:java": "#eaeaead0",
     "*.documentation:java": "#c4c5a27a"
 }
