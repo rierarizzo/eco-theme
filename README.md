@@ -25,7 +25,7 @@ Optimized highlighting for:
 - JavaScript, TypeScript, React, Angular, HTML, CSS, Astro
 - Java, Groovy, Python, Go, Rust, Bash
 - Dart, Flutter
-- JSON, YAML, TOML, XML, Terraform (HCL), Jenkinsfile
+- JSON, YAML, TOML, XML, CSV, Terraform (HCL), Jenkinsfile
 - Markdown
 
 The theme also ships Rust semantic token colors, so rust-analyzer highlights Rust consistently with no extra settings.
@@ -36,15 +36,18 @@ The theme also ships Rust semantic token colors, so rust-analyzer highlights Rus
 | ------- | ------- | ----- |
 | Text | Light Gray | `#ABB2BF` |
 | Comments | Muted Sage | `#c4c5a27a` |
-| Numbers / Constants | Mauve | `#b092a5` |
+| Numbers / Constants / TOML Dates | Mauve | `#b092a5` |
 | Keywords / Operators / Storage / Property Names | Slate Blue | `#7ca1b9` |
 | Strings / Annotations | Sage | `#c4c5a2` |
-| Functions / Tags | Coral | `#cc6666` |
-| Types | Teal | `#8abeb7` |
-| Variables / Java Imports | Bright Gray | `#eaeaead0` |
+| Functions / Tags / TOML Tables | Coral | `#cc6666` |
+| Types / Attributes / YAML Tags | Teal | `#8abeb7` |
+| Variables / Java Imports / YAML Anchors & Aliases | Bright Gray | `#eaeaead0` |
 | Rust Module Types / Go Escape Sequences | Sand | `#D4BE98` |
-| Rust Labels (semantic) | Rose | `#bd7f7f` |
+| Rust Labels / YAML Document Markers | Rose | `#bd7f7f` |
+| CSV Columns 4 / 10 Accents | Eco Bright Yellow / Green | `#e5ba7d` / `#73c991` |
 | Terminal | Eco ANSI palette | black `#2a2b2c`, red `#cc6666`, green `#c4c5a2`, yellow `#d4be98`, blue `#7ca1b9`, magenta `#b092a5`, cyan `#8abeb7`, white `#abb2bf` |
+
+Data formats follow one mapping: keys use Slate Blue, strings and attribute values Sage, numbers, constants and TOML dates Mauve, tags, entities and TOML table headers Coral, attributes and YAML tags Teal, comments and TOML `#:` directives Muted Sage, YAML anchors and aliases Bright Gray, and YAML document markers Rose. CSV columns cycle through the Eco palette across `rainbow1`–`rainbow10`, with Eco bright yellow and bright green keeping the first ten columns distinct.
 
 ## Windows Terminal
 

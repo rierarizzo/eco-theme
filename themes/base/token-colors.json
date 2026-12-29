@@ -14,7 +14,15 @@
             "entity.name.tag.hcl",
             "entity.name.tag.yaml",
             "punctuation.definition.template-expression",
-            "meta.import.java storage.modifier.java"
+            "meta.import.java storage.modifier.java",
+            "punctuation.support.type.property-name",
+            "punctuation.definition.entity.xml",
+            "support.other.directive.reserved.yaml",
+            "entity.name.tag.doctype",
+            "meta.tag.metadata.doctype.html entity.name.tag.html",
+            "meta.tag.metadata.doctype.html entity.other.attribute-name.html",
+            "meta.tag.sgml.doctype.html entity.name.tag.html",
+            "meta.tag.sgml.doctype.html entity.other.attribute-name.html"
         ],
         "settings": {
             "foreground": "#7ca1b9"
@@ -36,7 +44,9 @@
             "meta.preprocessor.script.dart",
             "punctuation.definition.comment.dart",
             "variable.name.source.dart",
-            "punctuation.definition.comment.go"
+            "punctuation.definition.comment.go",
+            "meta.preprocessor.toml",
+            "punctuation.definition.meta.preprocessor.toml"
         ],
         "settings": {
             "foreground": "#c4c5a27a"
@@ -62,7 +72,8 @@
             "keyword.operator.plus.exponent.decimal.go",
             "keyword.operator.plus.exponent.hexadecimal.go",
             "keyword.operator.minus.exponent.decimal.go",
-            "keyword.operator.minus.exponent.hexadecimal.go"
+            "keyword.operator.minus.exponent.hexadecimal.go",
+            "constant.other.time"
         ],
         "settings": {
             "foreground": "#b092a5"
@@ -74,18 +85,16 @@
             "support.function",
             "support.class.component",
             "support.type.property-name.table.toml",
+            "support.type.property-name.array.toml",
             "punctuation.definition.table.toml",
+            "punctuation.definition.array.table.toml",
             "keyword.control.at-rule.media.css",
             "meta.tag.tsx",
             "meta.tag.without-attributes.tsx",
-            "entity.name.tag.html",
-            "entity.name.tag.tsx",
-            "entity.name.tag.angular",
-            "entity.name.tag.astro",
-            "entity.name.tag.component.angular",
-            "entity.name.tag.localname.xml",
+            "entity.name.tag",
             "punctuation.definition.tag",
-            "constant.character.entity"
+            "constant.character.entity",
+            "constant.character.parameter-entity"
         ],
         "settings": {
             "foreground": "#cc6666"
@@ -140,7 +149,8 @@
             "entity.other.attribute-name.html",
             "entity.other.inherited-class.java",
             "support.type",
-            "support.class"
+            "support.class",
+            "source.yaml punctuation.definition.tag"
         ],
         "settings": {
             "foreground": "#8abeb7"
@@ -158,7 +168,8 @@
             "constant.other.key.java",
             "storage.modifier.package.java",
             "storage.modifier.import.java",
-            "meta.import.java variable.language.wildcard.java"
+            "meta.import.java variable.language.wildcard.java",
+            "entity.name.type.anchor.yaml"
         ],
         "settings": {
             "foreground": "#eaeaead0"
@@ -171,6 +182,40 @@
         ],
         "settings": {
             "foreground": "#D4BE98"
+        }
+    },
+    {
+        "scope": [
+            "entity.other.document.begin.yaml",
+            "entity.other.document.end.yaml"
+        ],
+        "settings": {
+            "foreground": "#bd7f7f"
+        }
+    },
+    {
+        "scope": [
+            "comment.rainbow4"
+        ],
+        "settings": {
+            "foreground": "#e5ba7d"
+        }
+    },
+    {
+        "scope": [
+            "markup.bold.rainbow9"
+        ],
+        "settings": {
+            "foreground": "#bd7f7f",
+            "fontStyle": ""
+        }
+    },
+    {
+        "scope": [
+            "invalid.rainbow10"
+        ],
+        "settings": {
+            "foreground": "#73c991"
         }
     },
     {
