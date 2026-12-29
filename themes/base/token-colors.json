@@ -22,7 +22,13 @@
             "meta.tag.metadata.doctype.html entity.name.tag.html",
             "meta.tag.metadata.doctype.html entity.other.attribute-name.html",
             "meta.tag.sgml.doctype.html entity.name.tag.html",
-            "meta.tag.sgml.doctype.html entity.other.attribute-name.html"
+            "meta.tag.sgml.doctype.html entity.other.attribute-name.html",
+            "variable.parameter.function.language.special.self.python",
+            "variable.parameter.function.language.special.cls.python",
+            "constant.other.key.perl",
+            "constant.other.bareword.perl",
+            "storage.type.const.php",
+            "storage.type.sub.perl"
         ],
         "settings": {
             "foreground": "#7ca1b9"
@@ -46,7 +52,8 @@
             "variable.name.source.dart",
             "punctuation.definition.comment.go",
             "meta.preprocessor.toml",
-            "punctuation.definition.meta.preprocessor.toml"
+            "punctuation.definition.meta.preprocessor.toml",
+            "keyword.command.rem.batchfile"
         ],
         "settings": {
             "foreground": "#c4c5a27a"
@@ -56,7 +63,14 @@
         "scope": [
             "constant.numeric",
             "constant.language",
-            "constant.other.caps.rust",
+            "constant.other.caps",
+            "constant.other.ellipsis.python",
+            "constant.other.php",
+            "constant.other.class.php",
+            "constant.enum.php",
+            "source.php support.constant",
+            "constant.global.julia",
+            "constant.other.symbol",
             "punctuation.definition.interpolation.rust",
             "meta.interpolation.rust",
             "keyword.operator.exponent.rust",
@@ -83,6 +97,8 @@
         "scope": [
             "entity.name.function",
             "support.function",
+            "meta.function-call.generic.python",
+            "variable.legacy.builtin.python",
             "support.class.component",
             "support.type.property-name.table.toml",
             "support.type.property-name.array.toml",
@@ -147,7 +163,11 @@
             "meta.tag.attributes.tsx",
             "entity.other.attribute-name",
             "entity.other.attribute-name.html",
-            "entity.other.inherited-class.java",
+            "entity.other.inherited-class",
+            "entity.other.alias.php",
+            "keyword.other.type",
+            "support.attribute",
+            "support.namespace",
             "support.type",
             "support.class",
             "source.yaml punctuation.definition.tag"
@@ -169,7 +189,11 @@
             "storage.modifier.package.java",
             "storage.modifier.import.java",
             "meta.import.java variable.language.wildcard.java",
-            "entity.name.type.anchor.yaml"
+            "entity.name.type.anchor.yaml",
+            "variable.language.special.shell",
+            "variable.ruby",
+            "entity.name.variable.parameter.php",
+            "entity.name.class.lua"
         ],
         "settings": {
             "foreground": "#eaeaead0"
@@ -187,7 +211,10 @@
     {
         "scope": [
             "entity.other.document.begin.yaml",
-            "entity.other.document.end.yaml"
+            "entity.other.document.end.yaml",
+            "string.tag.lua",
+            "entity.name.goto-label.php",
+            "support.other.php"
         ],
         "settings": {
             "foreground": "#bd7f7f"
