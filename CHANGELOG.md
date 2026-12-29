@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [1.3.0] - 2026-12-29
+
+### Added
+- Exhaustive data-format highlighting for XML, HTML, CSV, JSON/JSONC/JSONL, YAML and TOML with consistent roles across keys, strings, numbers, constants, tags, tables, attributes, entities and comments.
+- CSV rainbow-column support for `rainbow1`–`rainbow10` using readable Eco colors, including Bright Yellow `#e5ba7d` and Bright Green `#73c991`.
+- Scripting language highlighting for Bash/Zsh, PowerShell, Python, Ruby, Perl, PHP, Lua, Batch, R and Julia.
+
+### Changed
+- Unified data-format colors: tags, entities and TOML table headers in Coral; attributes, types and YAML tags in Teal; YAML anchors and aliases in Bright Gray; YAML document markers and Lua/PHP labels in Rose; numbers, constants, TOML dates and Julia symbols in Mauve.
+- Aligned scripting colors with the Eco roles: Python `self`/`cls` and Perl hash keys in Slate Blue, Python calls/constants and inherited classes in Coral/Mauve/Teal, PHP types and attributes in Teal, Ruby locals in Bright Gray, and shell special variables in Bright Gray.
+
+### Fixed
+- TOML `#:` directives now use the comment color, TOML array tables match table headers, and Batch `rem` matches the comment color.
+
 ## [1.2.3] - 2026-12-29
 
 ### Changed
