@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [1.2.0] - 2026-12-29
+
+### Changed
+- Java highlighting is calmer for verbose code and works with both the Red Hat and Oracle Java extensions: keywords use one blue, modifiers, operators, method calls, ternary operators and lambda arrows stay neutral, `this`/`super` use variable gray, inherited types are teal, annotations are sage, and Javadoc tags and names match the muted comment color.
+
 ## [1.1.0] - 2026-12-26
 
 ### Added
