@@ -3,7 +3,7 @@
 	"displayName": "Eco Theme",
 	"description": "Deep dark theme for VS Code with the Eco syntax palette.",
 	"publisher": "kenethriera",
-	"version": "1.2.1",
+	"version": "1.2.2",
 	"icon": "images/eco.png",
 	"engines": {
 		"vscode": "^1.60.0"
