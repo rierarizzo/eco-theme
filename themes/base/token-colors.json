@@ -47,7 +47,6 @@
             "constant.numeric",
             "constant.language",
             "constant.other.caps.rust",
-            "variable.language",
             "punctuation.definition.interpolation.rust",
             "meta.interpolation.rust",
             "keyword.operator.exponent.rust",
@@ -95,15 +94,20 @@
     {
         "scope": [
             "keyword.operator",
+            "variable.language",
             "storage.modifier",
             "storage.type.rust",
             "storage.type.module.rust",
-            "storage.type.function.ts",
-            "storage.type.function.tsx",
-            "storage.type.function.python",
-            "storage.type.function.async.python",
+            "storage.type.function",
+            "storage.type.class",
+            "storage.type.interface",
+            "storage.type.type",
+            "storage.type.js",
+            "storage.type.jsx",
             "storage.type.ts",
             "storage.type.tsx",
+            "storage.type.def.groovy",
+            "storage.type.local.java",
             "storage.modifier.mut.rust",
             "storage.modifier.async.ts",
             "storage.modifier.async.tsx",
@@ -112,7 +116,6 @@
             "meta.attribute.rust keyword.operator.assignment.equal.rust",
             "meta.attribute.rust keyword.operator.namespace.rust",
             "meta.attribute.rust punctuation",
-            "variable.language.rust",
             "support.type.property-name",
             "support.type.property-name.json punctuation",
             "punctuation.definition.entity.css",
@@ -122,7 +125,7 @@
             "entity.other.attribute-name.pseudo-class.css"
         ],
         "settings": {
-            "foreground": "#7fa1bd"
+            "foreground": "#7ca1b9"
         }
     },
     {
@@ -152,8 +155,7 @@
             "meta.jsx.children.tsx",
             "meta.object-literal.key.js",
             "meta.object-literal.key.tsx",
-            "constant.other.key.java",
-            "constant.language.java"
+            "constant.other.key.java"
         ],
         "settings": {
             "foreground": "#eaeaead0"
@@ -162,19 +164,13 @@
     {
         "scope": [
             "entity.name.type.mod.rust",
-            "constant.character.escape.go"
+            "constant.character.escape.go",
+            "storage.modifier.package.java",
+            "storage.modifier.import.java",
+            "meta.import.java variable.language.wildcard.java"
         ],
         "settings": {
             "foreground": "#D4BE98"
-        }
-    },
-    {
-        "scope": [
-            "source.rust keyword.control",
-            "keyword.control.go"
-        ],
-        "settings": {
-            "foreground": "#bd7f7f"
         }
     },
     {
@@ -249,17 +245,16 @@
             "string.other.link.title.markdown"
         ],
         "settings": {
-            "foreground": "#7fa1bd"
+            "foreground": "#7ca1b9"
         }
     },
     {
         "scope": [
             "source.java keyword.control.ternary.java",
-            "source.java storage.type.function.arrow.java",
-            "source.java variable.language"
+            "source.java storage.type.function.arrow.java"
         ],
         "settings": {
-            "foreground": "#7fa1bd"
+            "foreground": "#7ca1b9"
         }
     },
     {

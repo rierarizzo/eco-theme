@@ -10,7 +10,7 @@
 
 ## Theme
 
-- **Eco Dark Theme**: a deep dark UI paired with the Eco syntax palette: muted sage strings, coral functions, steel-blue operators and teal types on a `#121314` editor background.
+- **Eco Dark Theme**: a deep dark UI paired with the Eco syntax palette: muted sage strings, coral functions, slate-blue keywords and operators, and teal types on a `#121314` editor background.
 
 ## Installation
 
@@ -37,14 +37,13 @@ The theme also ships Rust semantic token colors, so rust-analyzer highlights Rus
 | Text | Light Gray | `#ABB2BF` |
 | Comments | Muted Sage | `#c4c5a27a` |
 | Numbers / Constants | Mauve | `#b092a5` |
-| Keywords | Slate Blue | `#7ca1b9` |
-| Strings | Sage | `#c4c5a2` |
+| Keywords / Operators / Storage / Property Names | Slate Blue | `#7ca1b9` |
+| Strings / Annotations | Sage | `#c4c5a2` |
 | Functions / Tags | Coral | `#cc6666` |
-| Operators / Storage / Property Names | Steel Blue | `#7fa1bd` |
 | Types | Teal | `#8abeb7` |
 | Variables | Bright Gray | `#eaeaead0` |
-| Rust Module Types / Go Escape Sequences | Sand | `#D4BE98` |
-| Rust / Go Control Flow | Rose | `#bd7f7f` |
+| Java Imports / Rust Module Types / Go Escape Sequences | Sand | `#D4BE98` |
+| Rust Labels (semantic) | Rose | `#bd7f7f` |
 | Terminal | Eco ANSI palette | black `#2a2b2c`, red `#cc6666`, green `#c4c5a2`, yellow `#d4be98`, blue `#7ca1b9`, magenta `#b092a5`, cyan `#8abeb7`, white `#abb2bf` |
 
 ## Windows Terminal
