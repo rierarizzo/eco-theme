@@ -37,5 +37,8 @@
     "escapeSequence:rust": "#c4c5a2",
     "formatSpecifier:rust": "#b092a5",
     "operator.controlFlow:rust": "#7fa1bd",
-    "comment.documentation:rust": "#c4c5a27a"
+    "comment.documentation:rust": "#c4c5a27a",
+    "namespace:java": "#7fa1bd",
+    "*.importDeclaration:java": "#7fa1bd",
+    "*.documentation:java": "#c4c5a27a"
 }

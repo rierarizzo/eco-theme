@@ -13,7 +13,8 @@
             "entity.name.tag.terraform",
             "entity.name.tag.hcl",
             "entity.name.tag.yaml",
-            "punctuation.definition.template-expression"
+            "punctuation.definition.template-expression",
+            "meta.import.java storage.modifier.java"
         ],
         "settings": {
             "foreground": "#7ca1b9"
@@ -152,8 +153,7 @@
             "meta.object-literal.key.js",
             "meta.object-literal.key.tsx",
             "constant.other.key.java",
-            "constant.language.java",
-            "source.java variable.language"
+            "constant.language.java"
         ],
         "settings": {
             "foreground": "#eaeaead0"
@@ -254,15 +254,12 @@
     },
     {
         "scope": [
-            "source.java storage.modifier",
-            "source.java keyword.operator",
             "source.java keyword.control.ternary.java",
             "source.java storage.type.function.arrow.java",
-            "source.java meta.method-call.java entity.name.function.java",
-            "source.java meta.function-call.java entity.name.function.java"
+            "source.java variable.language"
         ],
         "settings": {
-            "foreground": "#ABB2BF"
+            "foreground": "#7fa1bd"
         }
     },
     {
