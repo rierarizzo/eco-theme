@@ -134,7 +134,7 @@
             "meta.tag.attributes.tsx",
             "entity.other.attribute-name",
             "entity.other.attribute-name.html",
-            "meta.declaration.annotation.java",
+            "entity.other.inherited-class.java",
             "support.type",
             "support.class"
         ],
@@ -152,7 +152,8 @@
             "meta.object-literal.key.js",
             "meta.object-literal.key.tsx",
             "constant.other.key.java",
-            "constant.language.java"
+            "constant.language.java",
+            "source.java variable.language"
         ],
         "settings": {
             "foreground": "#eaeaead0"
@@ -183,7 +184,9 @@
             "keyword.other.unit",
             "meta.property-value.css",
             "meta.property-list.css",
-            "variable.parameter.url.css"
+            "variable.parameter.url.css",
+            "meta.declaration.annotation.java",
+            "storage.type.annotation.java"
         ],
         "settings": {
             "foreground": "#c4c5a2"
@@ -247,6 +250,29 @@
         ],
         "settings": {
             "foreground": "#7fa1bd"
+        }
+    },
+    {
+        "scope": [
+            "source.java storage.modifier",
+            "source.java keyword.operator",
+            "source.java keyword.control.ternary.java",
+            "source.java storage.type.function.arrow.java",
+            "source.java meta.method-call.java entity.name.function.java",
+            "source.java meta.function-call.java entity.name.function.java"
+        ],
+        "settings": {
+            "foreground": "#ABB2BF"
+        }
+    },
+    {
+        "scope": [
+            "comment.block.javadoc keyword.other.documentation.javadoc.java",
+            "comment.block.javadoc variable.parameter.java",
+            "comment.block.javadoc entity.name.type.class.java"
+        ],
+        "settings": {
+            "foreground": "#c4c5a27a"
         }
     }
 ]
